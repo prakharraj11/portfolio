@@ -53,10 +53,10 @@ function Introduction() {
           <h1 id="intro-title">
             Prakhar <span>Raj.</span>
           </h1>
-          <p className="intro-role">Software engineering & applied AI</p>
+          <p className="intro-role">Software engineering & Deep Learning</p>
           <p className="intro-description">
-            I build systems that turn messy data into something people can
-            inspect, understand, and use.
+            I build scalable systems that turn messy data into something people can
+            inspect, understand, and use. I also love messing around with Deep Learning Systems (mathematically).
           </p>
           <a className="hero-link" href="#about">
             About me <Arrow direction="down" />

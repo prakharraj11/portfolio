@@ -56,7 +56,7 @@ function Introduction() {
           <p className="intro-role">Software engineering & Deep Learning</p>
           <p className="intro-description">
             I build scalable systems that turn messy data into something people can
-            inspect, understand, and use. I also love messing around with Deep Learning Systems (mathematically).
+            inspect, understand, and use. I also love fooling around with Deep Learning Systems (mathematically).
           </p>
           <a className="hero-link" href="#about">
             About me <Arrow direction="down" />
